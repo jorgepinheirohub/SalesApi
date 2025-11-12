@@ -18,3 +18,5 @@ docker compose up -d
 #### USING Visual Studio 22 or other editors
 ```
 You can open any editor and run the application locally
+```
+Then access the url http://localhost:5001/swagger/index.html
